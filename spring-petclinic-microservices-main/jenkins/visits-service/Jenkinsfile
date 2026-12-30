@@ -1,0 +1,9 @@
+// Pilot migration: Visits Service delegates common CI/CD behaviour to the Shared Library.
+// Keep the library branch pinned during development; change to the approved release version after merge.
+@Library('petclinic-shared-library@feature/jenkins-shared-library-refactor') _
+
+petclinicPipeline(
+    service: 'visits-service',
+    module: 'spring-petclinic-visits-service',
+    port: '8082'
+)
